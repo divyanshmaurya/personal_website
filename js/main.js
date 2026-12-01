@@ -74,4 +74,32 @@
     );
     sections.forEach((s) => spy.observe(s));
   }
+
+  /* ---------- Hero "currently" typewriter ---------- */
+  const rot = document.getElementById('rotator');
+  if (rot) {
+    const phrases = [
+      'building agentic AI at MSITEK',
+      'shipping SMart Retail AI to the SAP Store',
+      'decoding EEG for a brain-controlled wheelchair',
+      'open to AI / ML & software engineering roles',
+    ];
+    if (prefersReduced) {
+      rot.textContent = phrases[0];
+    } else {
+      let pi = 0, ci = 0, deleting = false;
+      const tick = () => {
+        const full = phrases[pi];
+        rot.textContent = full.slice(0, ci);
+        if (!deleting) {
+          if (ci < full.length) { ci++; setTimeout(tick, 42); }
+          else { deleting = true; setTimeout(tick, 1900); }
+        } else {
+          if (ci > 0) { ci--; setTimeout(tick, 22); }
+          else { deleting = false; pi = (pi + 1) % phrases.length; setTimeout(tick, 360); }
+        }
+      };
+      setTimeout(tick, 900);
+    }
+  }
 })();
