@@ -70,7 +70,7 @@
           }
         });
       },
-      { threshold: 0.3, rootMargin: '-25% 0px -45% 0px' }
+      { threshold: 0, rootMargin: '-40% 0px -59% 0px' }
     );
     sections.forEach((s) => spy.observe(s));
   }

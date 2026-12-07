@@ -37,8 +37,8 @@
     <div class="nav__inner">
       <a href="#top" class="nav__logo" aria-label="Divyansh Maurya — home">dm<b>.</b></a>
       <nav class="nav__links" aria-label="Primary">
-        <a href="#work">Work</a>
         <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
         <a href="#writing">Writing</a>
         <a href="#about">About</a>
         <a href="#education">Education</a>
@@ -50,8 +50,8 @@
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
       <a href="#writing">Writing</a>
       <a href="#about">About</a>
       <a href="#education">Education</a>
@@ -158,112 +158,11 @@
       </div>
     </section>
 
-    <!-- ============ FEATURED PROJECT ============ -->
-    <section class="section" id="work">
-      <div class="container">
-        <header class="shead reveal">
-          <p class="shead__label"><b>01</b> ASSISTIVE BCI · REAL-TIME ML</p>
-          <h2 class="shead__title">Featured Project</h2>
-        </header>
-
-        <div class="pcover feature__cover reveal"><img src="assets/project-bci.svg" alt="" aria-hidden="true" loading="lazy" /></div>
-
-        <div class="feature">
-          <div class="feature__main reveal">
-            <p class="feature__kicker">BRAIN–COMPUTER INTERFACE</p>
-            <h3 class="feature__title">Brain-Controlled Wheelchair</h3>
-            <p class="feature__desc">
-              A real-time, event-driven pipeline (FastAPI, Kafka, Spark, Delta Lake, Redis) that turns
-              EEG motor-imagery into live wheelchair commands — orchestrated by a LangGraph agent
-              loop and grounded with pgvector retrieval, with Redis caching for low-latency prediction retrieval.
-            </p>
-            <div class="feature__points">
-              <div class="feature__point">
-                <span class="mono">01</span>
-                <div><h4>Agentic real-time loop</h4><p>A LangGraph loop runs signal-quality self-checks before acting and uses pgvector retrieval to ground each prediction's explanation.</p></div>
-              </div>
-              <div class="feature__point">
-                <span class="mono">02</span>
-                <div><h4>Ensemble model</h4><p>PyTorch EEGNet + ShallowConvNet ensemble, pre-trained on 153 subjects across 3 datasets with 50-shot per-user calibration.</p></div>
-              </div>
-              <div class="feature__point">
-                <span class="mono">03</span>
-                <div><h4>Reproducible research</h4><p>Hypotheses tested across 33 experiment configurations tracked in MLflow, documented in Quarto + ggplot2 and an IEEE-format paper.</p></div>
-              </div>
-            </div>
-            <div class="feature__links">
-              <a class="link-mono" href="https://github.com/divyanshmaurya" target="_blank" rel="noopener">Repository ↗</a>
-              <a class="link-mono" href="#writing">Benchmark notes ↗</a>
-            </div>
-          </div>
-
-          <aside class="metric reveal">
-            <div class="metric__head">
-              <span class="metric__name">BCI IV-2a</span>
-              <span class="metric__tag">Measured</span>
-            </div>
-            <div class="metric__big">88.1%</div>
-            <div class="metric__sub">CLASSIFICATION ACCURACY · 3-CLASS MOTOR IMAGERY</div>
-            <div class="metric__rows">
-              <div class="metric__row"><span>Subjects (pre-train)</span><span>153</span></div>
-              <div class="metric__row"><span>EEG datasets</span><span>3</span></div>
-              <div class="metric__row"><span>Experiment configs</span><span>33</span></div>
-              <div class="metric__row"><span>Calibration</span><span>50-shot</span></div>
-            </div>
-            <div class="metric__foot"><span>EEGNet + ShallowConvNet ensemble</span><span>PyTorch</span></div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SELECTED PROJECTS ============ -->
-    <section class="section">
-      <div class="container">
-        <header class="shead reveal">
-          <p class="shead__label"><b>02</b> PROJECTS</p>
-          <h2 class="shead__title">Selected Projects</h2>
-          <p class="shead__sub">Agentic AI systems, applied machine learning, and reproducible research.</p>
-        </header>
-
-        <div class="plist">
-          <article class="pitem reveal">
-            <span class="pitem__num">01</span>
-            <div>
-              <div class="pcover"><img src="assets/project-spatioverse.svg" alt="" aria-hidden="true" loading="lazy" /></div>
-              <h3 class="pitem__title"><a href="https://github.com/SpatioVerse/SpatioVerse" target="_blank" rel="noopener">SpatioVerse</a> <span class="arrow">↗</span></h3>
-              <p class="pitem__desc">A multimodal AI interior-design studio. Upload a photo, video, or YouTube walkthrough and a multi-model <strong>Gemini 4</strong> pipeline rebuilds the room in walkable 3D, locking furniture you already own at $0. Redesign by dragging or by multilingual voice ("move the sofa left," "a minimalist look under $800"), then drop in real, color-matched <strong>Shopify</strong> products — routed by the <strong>Decisions API</strong>, matched by Gemini Vision to one of 46 PBR 3D models — that generate a buyer-controlled checkout link. Every AI layout is validated by deterministic code for collisions, 3-ft walkways, doorway clearance, and budget, with one automatic repair pass — plans are checked, not trusted. Built for Google's Gemini 4 × Shopify shop.dev hackathon (NYC, Nov 2026).</p>
-              <ul class="chips"><li>Gemini 4</li><li>Decisions API</li><li>Gemini Live · Voice</li><li>Shopify Shop MCP</li><li>Three.js / 3D</li><li>Next.js · TypeScript</li><li>Zod</li></ul>
-            </div>
-          </article>
-          <article class="pitem reveal">
-            <span class="pitem__num">02</span>
-            <div>
-              <div class="pcover"><img src="assets/project-subnest.svg" alt="" aria-hidden="true" loading="lazy" /></div>
-              <h3 class="pitem__title"><a href="https://subnest.ai" target="_blank" rel="noopener">SubNest — AI &amp; Automation Tools for Real Estate</a> <span class="arrow">↗</span></h3>
-              <p class="pitem__desc">A commercial real-estate deal-analysis <strong>prototype</strong> on fictional sample data. Upload or paste an offering memo and rent roll; a <strong>Gemini</strong> model extracts each figure with the exact source quote, unit-tested <strong>TypeScript</strong> computes the metrics (cap rate, WALT, lease rollover, DSCR, cash-on-cash, hold-period IRR), and it drafts a one-page investment memo with an Excel export. A leasing assistant scores and routes tenant inquiries, matches vacant suites, and drafts replies in the inquiry's language for a broker to approve; an "Ask SubNest" chat answers only from the deal and leasing data, citing its sources. The rule: the AI extracts, tested code calculates, a person approves.</p>
-              <ul class="chips"><li>React</li><li>TypeScript</li><li>Gemini API</li><li>Tailwind</li><li>Vitest</li><li>Vercel</li></ul>
-              <div class="pitem__links"><a class="link-mono" href="https://github.com/divyanshmaurya/subnest_upgrade" target="_blank" rel="noopener">GitHub ↗</a></div>
-            </div>
-          </article>
-          <article class="pitem reveal">
-            <span class="pitem__num">03</span>
-            <div>
-              <div class="pcover"><img src="assets/project-digitaltwin.svg" alt="" aria-hidden="true" loading="lazy" /></div>
-              <h3 class="pitem__title">AI Workforce Digital Twin <span class="arrow">↗</span></h3>
-              <p class="pitem__desc">Chi-square tests and logistic regression in R on IBM HR data (1,470 × 35), comparing seven classifiers via cross-validation, then simulating 5-year leadership gaps under HR what-if scenarios in R Markdown — exposing succession gaps that static plans miss.</p>
-              <ul class="chips"><li>R</li><li>Logistic Regression</li><li>Cross-Validation</li><li>Simulation</li><li>R Markdown</li></ul>
-            </div>
-          </article>
-        </div>
-        <div style="margin-top:28px"><a class="link-mono reveal" href="https://github.com/divyanshmaurya" target="_blank" rel="noopener">More on GitHub ↗</a></div>
-      </div>
-    </section>
-
     <!-- ============ EXPERIENCE ============ -->
     <section class="section" id="experience">
       <div class="container">
         <header class="shead reveal">
-          <p class="shead__label"><b>03</b> ENGINEERING BACKGROUND</p>
+          <p class="shead__label"><b>01</b> ENGINEERING BACKGROUND</p>
           <h2 class="shead__title">Experience</h2>
         </header>
 
@@ -365,6 +264,107 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PROJECT ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="shead reveal">
+          <p class="shead__label"><b>02</b> ASSISTIVE BCI · REAL-TIME ML</p>
+          <h2 class="shead__title">Featured Project</h2>
+        </header>
+
+        <div class="pcover feature__cover reveal"><img src="assets/project-bci.svg" alt="" aria-hidden="true" loading="lazy" /></div>
+
+        <div class="feature">
+          <div class="feature__main reveal">
+            <p class="feature__kicker">BRAIN–COMPUTER INTERFACE</p>
+            <h3 class="feature__title">Brain-Controlled Wheelchair</h3>
+            <p class="feature__desc">
+              A real-time, event-driven pipeline (FastAPI, Kafka, Spark, Delta Lake, Redis) that turns
+              EEG motor-imagery into live wheelchair commands — orchestrated by a LangGraph agent
+              loop and grounded with pgvector retrieval, with Redis caching for low-latency prediction retrieval.
+            </p>
+            <div class="feature__points">
+              <div class="feature__point">
+                <span class="mono">01</span>
+                <div><h4>Agentic real-time loop</h4><p>A LangGraph loop runs signal-quality self-checks before acting and uses pgvector retrieval to ground each prediction's explanation.</p></div>
+              </div>
+              <div class="feature__point">
+                <span class="mono">02</span>
+                <div><h4>Ensemble model</h4><p>PyTorch EEGNet + ShallowConvNet ensemble, pre-trained on 153 subjects across 3 datasets with 50-shot per-user calibration.</p></div>
+              </div>
+              <div class="feature__point">
+                <span class="mono">03</span>
+                <div><h4>Reproducible research</h4><p>Hypotheses tested across 33 experiment configurations tracked in MLflow, documented in Quarto + ggplot2 and an IEEE-format paper.</p></div>
+              </div>
+            </div>
+            <div class="feature__links">
+              <a class="link-mono" href="https://github.com/divyanshmaurya" target="_blank" rel="noopener">Repository ↗</a>
+              <a class="link-mono" href="#writing">Benchmark notes ↗</a>
+            </div>
+          </div>
+
+          <aside class="metric reveal">
+            <div class="metric__head">
+              <span class="metric__name">BCI IV-2a</span>
+              <span class="metric__tag">Measured</span>
+            </div>
+            <div class="metric__big">88.1%</div>
+            <div class="metric__sub">CLASSIFICATION ACCURACY · 3-CLASS MOTOR IMAGERY</div>
+            <div class="metric__rows">
+              <div class="metric__row"><span>Subjects (pre-train)</span><span>153</span></div>
+              <div class="metric__row"><span>EEG datasets</span><span>3</span></div>
+              <div class="metric__row"><span>Experiment configs</span><span>33</span></div>
+              <div class="metric__row"><span>Calibration</span><span>50-shot</span></div>
+            </div>
+            <div class="metric__foot"><span>EEGNet + ShallowConvNet ensemble</span><span>PyTorch</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED PROJECTS ============ -->
+    <section class="section">
+      <div class="container">
+        <header class="shead reveal">
+          <p class="shead__label"><b>03</b> PROJECTS</p>
+          <h2 class="shead__title">Selected Projects</h2>
+          <p class="shead__sub">Agentic AI systems, applied machine learning, and reproducible research.</p>
+        </header>
+
+        <div class="plist">
+          <article class="pitem reveal">
+            <span class="pitem__num">01</span>
+            <div>
+              <div class="pcover"><img src="assets/project-spatioverse.svg" alt="" aria-hidden="true" loading="lazy" /></div>
+              <h3 class="pitem__title"><a href="https://github.com/SpatioVerse/SpatioVerse" target="_blank" rel="noopener">SpatioVerse</a> <span class="arrow">↗</span></h3>
+              <p class="pitem__desc">A multimodal AI interior-design studio. Upload a photo, video, or YouTube walkthrough and a multi-model <strong>Gemini 4</strong> pipeline rebuilds the room in walkable 3D, locking furniture you already own at $0. Redesign by dragging or by multilingual voice ("move the sofa left," "a minimalist look under $800"), then drop in real, color-matched <strong>Shopify</strong> products — routed by the <strong>Decisions API</strong>, matched by Gemini Vision to one of 46 PBR 3D models — that generate a buyer-controlled checkout link. Every AI layout is validated by deterministic code for collisions, 3-ft walkways, doorway clearance, and budget, with one automatic repair pass — plans are checked, not trusted. Built for Google's Gemini 4 × Shopify shop.dev hackathon (NYC, Nov 2026).</p>
+              <ul class="chips"><li>Gemini 4</li><li>Decisions API</li><li>Gemini Live · Voice</li><li>Shopify Shop MCP</li><li>Three.js / 3D</li><li>Next.js · TypeScript</li><li>Zod</li></ul>
+            </div>
+          </article>
+          <article class="pitem reveal">
+            <span class="pitem__num">02</span>
+            <div>
+              <div class="pcover"><img src="assets/project-subnest.svg" alt="" aria-hidden="true" loading="lazy" /></div>
+              <h3 class="pitem__title"><a href="https://subnest.ai" target="_blank" rel="noopener">SubNest — AI &amp; Automation Tools for Real Estate</a> <span class="arrow">↗</span></h3>
+              <p class="pitem__desc">A commercial real-estate deal-analysis <strong>prototype</strong> on fictional sample data. Upload or paste an offering memo and rent roll; a <strong>Gemini</strong> model extracts each figure with the exact source quote, unit-tested <strong>TypeScript</strong> computes the metrics (cap rate, WALT, lease rollover, DSCR, cash-on-cash, hold-period IRR), and it drafts a one-page investment memo with an Excel export. A leasing assistant scores and routes tenant inquiries, matches vacant suites, and drafts replies in the inquiry's language for a broker to approve; an "Ask SubNest" chat answers only from the deal and leasing data, citing its sources. The rule: the AI extracts, tested code calculates, a person approves.</p>
+              <ul class="chips"><li>React</li><li>TypeScript</li><li>Gemini API</li><li>Tailwind</li><li>Vitest</li><li>Vercel</li></ul>
+              <div class="pitem__links"><a class="link-mono" href="https://github.com/divyanshmaurya/subnest_upgrade" target="_blank" rel="noopener">GitHub ↗</a></div>
+            </div>
+          </article>
+          <article class="pitem reveal">
+            <span class="pitem__num">03</span>
+            <div>
+              <div class="pcover"><img src="assets/project-digitaltwin.svg" alt="" aria-hidden="true" loading="lazy" /></div>
+              <h3 class="pitem__title">AI Workforce Digital Twin <span class="arrow">↗</span></h3>
+              <p class="pitem__desc">Chi-square tests and logistic regression in R on IBM HR data (1,470 × 35), comparing seven classifiers via cross-validation, then simulating 5-year leadership gaps under HR what-if scenarios in R Markdown — exposing succession gaps that static plans miss.</p>
+              <ul class="chips"><li>R</li><li>Logistic Regression</li><li>Cross-Validation</li><li>Simulation</li><li>R Markdown</li></ul>
+            </div>
+          </article>
+        </div>
+        <div style="margin-top:28px"><a class="link-mono reveal" href="https://github.com/divyanshmaurya" target="_blank" rel="noopener">More on GitHub ↗</a></div>
       </div>
     </section>
 
