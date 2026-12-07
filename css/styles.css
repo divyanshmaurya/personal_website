@@ -206,6 +206,7 @@ strong { color: var(--text); font-weight: 600; }
 .pitem__title .arrow { color: var(--muted); transition: color .2s, transform .2s; }
 .pitem:hover .pitem__title .arrow { color: var(--green); transform: translate(2px, -2px); }
 .pitem__desc { color: var(--text-dim); font-size: 15px; max-width: 640px; margin-bottom: 14px; }
+.pitem__links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 14px; }
 
 /* chips */
 .chips { display: flex; flex-wrap: wrap; gap: 7px; }
