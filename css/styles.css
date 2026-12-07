@@ -330,3 +330,5 @@ strong { color: var(--text); font-weight: 600; }
   .stat { border-left: 0; padding-left: 0; }
   .skills__grp { grid-template-columns: 1fr; gap: 6px; }
 }
+.metric__namelink { color: inherit; text-decoration: underline; text-decoration-color: rgba(190, 221, 159, 0.45); text-underline-offset: 3px; transition: color .2s, text-decoration-color .2s; }
+.metric__namelink:hover { color: var(--green); text-decoration-color: var(--green); }
